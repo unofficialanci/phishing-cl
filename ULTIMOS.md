@@ -4,8 +4,9 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | 🔴 activo |
 | 2026-11-27 | `compraraqui[.]shop` | BancoEstado | credenciales bancarias | 🔴 activo |
-| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `telsurenlinea2[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `mitelsur[.]inomodul[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `enrel[.]life` | Entel | pago de deuda falsa | 🔴 activo |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-08-25 | `portate-movistar[.]shop` | Movistar | datos personales y pago | caido |
 | 2026-08-25 | `equipo-movistar[.]online` | Movistar | datos personales y pago | caido |
 | 2026-08-24 | `tu-movistar[.]shop` | Movistar | datos personales y pago | caido |
-| 2026-08-24 | `compraraqui[.]store` | BancoEstado | credenciales bancarias | caido |

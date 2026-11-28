@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--186ad355-aa4a-59a5-8b82-a33aaa3bee20",
+  "id": "bundle--b8de2dcc-597c-57e5-85a0-bec50a40ba23",
   "objects": [
     {
       "type": "identity",
@@ -10,6 +10,30 @@
       "modified": "2026-11-22T00:00:00.000Z",
       "name": "phishing-cl",
       "identity_class": "group",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8b334034-70af-575b-85c1-173ac0b4c707",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-11-28T00:00:00.000Z",
+      "modified": "2026-11-28T00:00:00.000Z",
+      "name": "Phishing TAG Total (Unired): tagtotal.grubtec.mx",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'tagtotal.grubtec.mx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-28T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "tag-total"
+      ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
@@ -46,7 +70,7 @@
       "created": "2026-11-25T00:00:00.000Z",
       "modified": "2026-11-25T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): mitelsur.gotammaintenance.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -2710,6 +2734,20 @@
         "Mirlo"
       ],
       "primary_motivation": "personal-gain",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--627b1fef-6219-523c-a3c9-525c29a88389",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-11-28T00:00:00.000Z",
+      "modified": "2026-11-28T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--8b334034-70af-575b-85c1-173ac0b4c707",
+      "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
