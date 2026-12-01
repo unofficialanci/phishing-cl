@@ -1,4 +1,5 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
+checkout-verificacion.online,https://checkout-verificacion.online/,66.29.148.141,BancoEstado,Compraquí de BancoEstado / Webpay,UANCI-PH01,embudo de pago,2026-12-01,activo,2026-12-01,
 tagtotal.grubtec.mx,https://tagtotal.grubtec.mx/,45.79.215.238,TAG Total (Unired),TAG Total,UANCI-PH02,pago de deuda falsa,2026-11-28,activo,2026-11-28,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 compraraqui.shop,http://compraraqui.shop/,66.29.148.167,BancoEstado,Compraquí de BancoEstado / Webpay,UANCI-PH01,credenciales bancarias,2026-11-27,activo,2026-11-29,campaña con operador en vivo (embudo telco → Compraquí/Webpay)
 mitelsur.gotammaintenance.com.mx,https://mitelsur.gotammaintenance.com.mx/,172.238.187.205,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-11-25,activo,2026-11-25,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz

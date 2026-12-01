@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--b8de2dcc-597c-57e5-85a0-bec50a40ba23",
+  "id": "bundle--4edc9ca3-6f0d-5f8a-9cb0-3e829658628d",
   "objects": [
     {
       "type": "identity",
@@ -10,6 +10,30 @@
       "modified": "2026-11-22T00:00:00.000Z",
       "name": "phishing-cl",
       "identity_class": "group",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbb91640-63b0-5c34-9dab-636907a30319",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "name": "Phishing BancoEstado: checkout-verificacion.online",
+      "description": "Sitio de phishing contra usuarios de Chile (embudo de pago). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'checkout-verificacion.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "bancoestado"
+      ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
@@ -2734,6 +2758,20 @@
         "Mirlo"
       ],
       "primary_motivation": "personal-gain",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ed407e15-b259-588e-b988-8d23dcae7f98",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-01T00:00:00.000Z",
+      "modified": "2026-12-01T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--dbb91640-63b0-5c34-9dab-636907a30319",
+      "target_ref": "intrusion-set--9ec9b0e2-bca6-5a78-a001-5c909d8f906e",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
