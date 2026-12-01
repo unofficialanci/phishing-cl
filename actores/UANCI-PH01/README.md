@@ -1,6 +1,6 @@
 # UANCI-PH01 · Tricahue
 
-*Embudo con operador en vivo.* Un operador humano sigue a la víctima en tiempo real y le empuja pantallas ("clave incorrecta", "ingresa tu código") hasta sacarle la tarjeta, las claves de la banca en línea y el segundo factor.
+*Captura de credenciales y tarjeta con operador en vivo.* Un operador humano sigue a la víctima en tiempo real y le empuja pantallas ("clave incorrecta", "ingresa tu código") hasta sacarle la tarjeta, las claves de la banca en línea y el segundo factor.
 
 **Cómo capta víctimas** (ha ido rotando):
 
@@ -24,7 +24,7 @@ Marcas suplantadas: [Banco de Chile](../../marcas/banco-de-chile/), [BancoEstado
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | embudo de pago | 🔴 activo |
+| 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-27 | `compraraqui[.]shop` | BancoEstado | credenciales bancarias | 🔴 activo |
 | 2026-11-19 | `comprameaqui[.]online` | BancoEstado | credenciales bancarias | caido |
 | 2026-11-08 | `portal-entel[.]online` | Entel | datos personales y pago | 🔴 activo |

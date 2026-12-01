@@ -8,7 +8,7 @@
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-01 | `checkout-verificacion[.]online` | [UANCI-PH01](../../actores/UANCI-PH01/) | embudo de pago | 🔴 activo |
+| 2026-12-01 | `checkout-verificacion[.]online` | [UANCI-PH01](../../actores/UANCI-PH01/) | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-27 | `compraraqui[.]shop` | [UANCI-PH01](../../actores/UANCI-PH01/) | credenciales bancarias | 🔴 activo |
 | 2026-11-21 | `estadoenlinea[.]dizukmex[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | credenciales bancarias y tarjeta | caido |
 | 2026-11-19 | `comprameaqui[.]online` | [UANCI-PH01](../../actores/UANCI-PH01/) | credenciales bancarias | caido |
