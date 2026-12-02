@@ -67,9 +67,19 @@ https://raw.githubusercontent.com/unofficialanci/phishing-cl/main/marcas/bancoes
 | `actor` | Actor al que se atribuye (`UANCI-PHnn` o `sin-atribuir`; ver [`actores/`](actores/)). |
 | `tipo` | Qué intenta robar: credenciales bancarias, tarjeta, segundo factor… |
 | `primera_deteccion` | Cuándo lo vimos por primera vez. Vacío si no se conoce. |
-| `estado` | `activo` o `caido` en el último export. |
+| `estado` | `activo` o `caido` en el último export (ver [regla de las 48 horas](#estado-activo-o-caído)). |
 | `publicado` | Cuándo se aprobó su publicación. |
 | `nota` | Advertencias útiles, p. ej. *subdominio inyectado: NO bloquear el dominio raíz*. |
+
+### Estado: activo o caído
+
+Algunos kits no responden de forma continua: se apagan y vuelven, muestran una
+página de espera del hosting o responden distinto según quién los visita. Para
+no sacar del bloqueo un sitio que sigue operando, un dominio se mantiene como
+**activo** mientras se haya visto funcionando en las últimas **48 horas**, aunque
+en este momento no responda. Pasa a **caído** solo después de 48 horas sin verlo
+activo y de confirmarlo desde otra red. Si un sitio caído vuelve a operar,
+regresa a `activo` y a los `activos.txt`.
 
 ## Cómo se detecta
 
