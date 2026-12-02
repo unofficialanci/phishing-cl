@@ -4,6 +4,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-12-02 | `tag-cl[.]sbs` | Pasaste sin TAG (autopistas) | phishing | 🔴 activo |
 | 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | caido |
 | 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | 🔴 activo |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-09-04 | `compre-aqui[.]site` | BancoEstado | credenciales bancarias | caido |
 | 2026-09-02 | `compra-qui[.]site` | BancoEstado | credenciales bancarias | caido |
 | 2026-08-28 | `comprar-aqui[.]online` | BancoEstado | credenciales bancarias | caido |
-| 2026-08-25 | `portate-movistar[.]shop` | Movistar | datos personales y pago | caido |

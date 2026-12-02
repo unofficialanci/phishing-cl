@@ -19,4 +19,5 @@ Cada carpeta tiene un `activos.txt` (para bloquear) y un `iocs.csv` (histórico)
 | [CGE](cge/) | — | 1 | — |
 | [Cencosud](cencosud/) | — | 1 | 2026-11-12 |
 | [Líder](lider/) | — | 1 | — |
+| [Pasaste sin TAG (autopistas)](pasaste-sin-tag/) | 1 | 1 | 2026-12-02 |
 | [WOM](wom/) | 1 | 1 | 2026-09-22 |

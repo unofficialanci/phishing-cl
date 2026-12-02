@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--eafa60ec-caf7-5f8f-a016-c6e5db62f396",
+  "id": "bundle--9c936cd3-df51-5588-8040-f5075cc58fd3",
   "objects": [
     {
       "type": "identity",
@@ -10,6 +10,30 @@
       "modified": "2026-11-22T00:00:00.000Z",
       "name": "phishing-cl",
       "identity_class": "group",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b8d978e2-3e44-5312-8e45-32a0bafe757c",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-02T00:00:00.000Z",
+      "modified": "2026-12-02T00:00:00.000Z",
+      "name": "Phishing Pasaste sin TAG (autopistas): tag-cl.sbs",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'tag-cl.sbs']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-02T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "pasaste-sin-tag"
+      ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
