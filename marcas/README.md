@@ -12,8 +12,8 @@ Cada carpeta tiene un `activos.txt` (para bloquear) y un `iocs.csv` (histórico)
 | [Entel](entel/) | 3 | 8 | 2026-08-19 → 2026-11-24 |
 | [Falabella](falabella/) | — | 6 | 2026-11-12 |
 | [Tiendas falsas (sin marca)](tiendas-falsas/) | 1 | 6 | 2026-05-29 → 2026-10-13 |
+| [Banco Santander](santander/) | 1 | 3 | 2026-12-02 |
 | [Metrogas](metrogas/) | — | 3 | — |
-| [Banco Santander](santander/) | — | 2 | — |
 | [Banco de Chile](banco-de-chile/) | — | 2 | 2026-09-22 → 2026-11-24 |
 | [Bci](bci/) | — | 1 | 2026-11-23 |
 | [CGE](cge/) | — | 1 | — |

@@ -2,4 +2,5 @@
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
 mitelsur.gotammaintenance.com.mx
 tagtotal.grubtec.mx
+tusantachfle.impulsaplomeria.com
 tutelsurenlinea.gestransporte.com.mx
