@@ -4,15 +4,15 @@ Cada carpeta tiene un `activos.txt` (para bloquear) y un `iocs.csv` (histórico)
 
 | Marca | Activos | Total | Periodo |
 |---|---|---|---|
-| [Telsur (GTD)](telsur/) | 3 | 22 | 2026-11-05 → 2026-12-03 |
+| [Telsur (GTD)](telsur/) | 2 | 22 | 2026-11-05 → 2026-12-03 |
 | [BancoEstado](bancoestado/) | 2 | 21 | 2026-03-06 → 2026-12-01 |
 | [Transbank (Webpay)](transbank/) | — | 19 | 2026-03-03 → 2026-08-05 |
 | [Movistar](movistar/) | — | 11 | 2026-04-02 → 2026-09-08 |
-| [TAG Total (Unired)](tag-total/) | 1 | 10 | 2026-11-12 → 2026-11-28 |
+| [TAG Total (Unired)](tag-total/) | 1 | 11 | 2026-11-12 → 2026-11-28 |
 | [Entel](entel/) | 3 | 8 | 2026-08-19 → 2026-11-24 |
 | [Falabella](falabella/) | — | 6 | 2026-11-12 |
 | [Tiendas falsas (sin marca)](tiendas-falsas/) | 1 | 6 | 2026-05-29 → 2026-10-13 |
-| [Banco Santander](santander/) | 1 | 3 | 2026-12-02 |
+| [Banco Santander](santander/) | — | 3 | 2026-12-02 |
 | [Metrogas](metrogas/) | — | 3 | — |
 | [Banco de Chile](banco-de-chile/) | — | 2 | 2026-09-22 → 2026-11-24 |
 | [Bci](bci/) | — | 1 | 2026-11-23 |
