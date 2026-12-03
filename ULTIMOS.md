@@ -25,7 +25,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-11-18 | `tutslur[.]cdisatelite[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-18 | `telsurechile[.]cecoban[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-18 | `tagtotalr[.]top` | TAG Total (Unired) | phishing | 🔴 activo |
-| 2026-11-18 | `tagtotalo[.]top` | Banco Santander | phishing | 🔴 activo |
+| 2026-11-18 | `tagtotalo[.]top` | Telsur (GTD) | phishing | 🔴 activo |
 | 2026-11-18 | `servicios[.]actanonverba[.]mx` | Telsur (GTD) | redirector hacia el kit | caido |
 | 2026-11-17 | `telsurchile[.]beautyl[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-17 | `tagtotal[.]elcaporalmx[.]com` | TAG Total (Unired) | pago de deuda falsa | caido |

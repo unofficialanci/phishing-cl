@@ -1,5 +1,4 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
 tusantachfle.impulsaplomeria.com,https://tusantachfle.impulsaplomeria.com/2bbfe8db370dc079/personas/,45.79.198.83,Banco Santander,Santander,UANCI-PH02,"credenciales bancarias, clave dinámica y tarjeta",2026-12-02,caido,2026-12-02,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
-tagtotalo.top,https://tagtotalo.top/,172.67.135.244,Banco Santander,Santander,sin-atribuir,phishing,2026-11-18,activo,2026-12-03,
 bsantanderpersonas.acap.com.mx,https://bsantanderpersonas.acap.com.mx/,,Banco Santander,,UANCI-PH02,credenciales bancarias,,caido,2026-11-23,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 acceso1santander.cl.accels.mx,https://acceso1santander.cl.accels.mx/,,Banco Santander,,UANCI-PH02,credenciales bancarias,,caido,2026-11-23,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
