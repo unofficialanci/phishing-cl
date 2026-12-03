@@ -20,7 +20,7 @@ comprameaqui.online,https://comprameaqui.online/,66.29.148.144,BancoEstado,Compr
 tutslur.cdisatelite.com,https://tutslur.cdisatelite.com/,104.194.138.248,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-11-18,caido,2026-11-23,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 telsurechile.cecoban.com,https://telsurechile.cecoban.com/,,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-11-18,caido,2026-11-23,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 tagtotalr.top,https://tagtotalr.top/,104.21.20.170,TAG Total (Unired),TAG Total,sin-atribuir,phishing,2026-11-18,activo,2026-12-03,
-tagtotalo.top,https://tagtotalo.top/,172.67.135.244,Telsur (GTD),Telsur/GTD,sin-atribuir,phishing,2026-11-18,activo,2026-12-03,
+tagtotalo.top,https://tagtotalo.top/,172.67.135.244,TAG Total (Unired),TAG Total,sin-atribuir,phishing,2026-11-18,activo,2026-12-03,
 servicios.actanonverba.mx,https://servicios.actanonverba.mx/,144.172.116.133,Telsur (GTD),Telsur/GTD,UANCI-PH02,redirector hacia el kit,2026-11-18,caido,2026-11-23,muestra una portada falsa y redirige a víctimas de Chile; subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 telsurchile.beautyl.com.mx,https://telsurchile.beautyl.com.mx/,,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-11-17,caido,2026-11-23,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 tagtotal.elcaporalmx.com,https://tagtotal.elcaporalmx.com/,167.88.175.156,TAG Total (Unired),TAG Total,UANCI-PH02,pago de deuda falsa,2026-11-17,caido,2026-11-24,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
