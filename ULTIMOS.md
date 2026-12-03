@@ -4,14 +4,15 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
+| 2026-12-03 | `telefoniadelsur2[.]carva[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-02 | `tusantachfle[.]impulsaplomeria[.]com` | Banco Santander | credenciales bancarias, clave dinámica y tarjeta | caido |
 | 2026-12-02 | `tag-cl[.]sbs` | Pasaste sin TAG (autopistas) | phishing | 🔴 activo |
-| 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | 🔴 activo |
+| 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | caido |
 | 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-27 | `compraraqui[.]shop` | BancoEstado | credenciales bancarias | 🔴 activo |
-| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `telsurenlinea2[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `mitelsur[.]inomodul[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `enrel[.]life` | Entel | pago de deuda falsa | 🔴 activo |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-09-17 | `compreme-aqui[.]online` | BancoEstado | credenciales bancarias | caido |
 | 2026-09-08 | `promocion-movistar[.]shop` | Movistar | datos personales y pago | caido |
 | 2026-09-07 | `compraqui-web[.]online` | BancoEstado | credenciales bancarias | caido |
-| 2026-09-04 | `compre-aqui[.]site` | BancoEstado | credenciales bancarias | caido |

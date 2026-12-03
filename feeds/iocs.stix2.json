@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--24ba1209-b05e-5aa3-b14c-c30406e1601e",
+  "id": "bundle--706e51bd-570a-5b95-9b8b-aef6fb7d4bb5",
   "objects": [
     {
       "type": "identity",
@@ -22,11 +22,35 @@
       "created": "2026-12-03T00:00:00.000Z",
       "modified": "2026-12-03T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): tutelsurenlinea.jkmdigital.com",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern": "[domain-name:value = 'tutelsurenlinea.jkmdigital.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-03T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "telsur"
+      ],
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7be27a4b-8190-5674-9f7c-618188bd7f3e",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "name": "Phishing Telsur (GTD): telefoniadelsur2.carva.mx",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'telefoniadelsur2.carva.mx']",
       "pattern_type": "stix",
       "valid_from": "2026-12-03T00:00:00.000Z",
       "labels": [
@@ -94,7 +118,7 @@
       "created": "2026-12-01T00:00:00.000Z",
       "modified": "2026-12-01T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): tutelsurenlinea.gestransporte.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -190,7 +214,7 @@
       "created": "2026-11-25T00:00:00.000Z",
       "modified": "2026-11-25T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): mitelsur.gotammaintenance.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -2867,6 +2891,20 @@
       "modified": "2026-12-03T00:00:00.000Z",
       "relationship_type": "indicates",
       "source_ref": "indicator--02a8c53d-6215-5494-9b5b-dfa01fd024b1",
+      "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--86c1ba15-f396-5011-a0af-7611cf9f6c84",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-03T00:00:00.000Z",
+      "modified": "2026-12-03T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--7be27a4b-8190-5674-9f7c-618188bd7f3e",
       "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"

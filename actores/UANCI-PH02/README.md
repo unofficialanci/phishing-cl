@@ -6,7 +6,7 @@ Desde noviembre de 2026 también usa **páginas falsas de banca** (BancoEstado) 
 
 **Por qué Mirlo:** el mirlo chileno (*Molothrus bonariensis*) es un parásito de nidos: pone sus huevos en nidos ajenos para que otros pájaros los críen. Este actor hace lo mismo: inyecta sus subdominios en zonas DNS de terceros y vive de la infraestructura de otros.
 
-**50** sitios · **3** activos · 2026-11-05 → 2026-12-03
+**51** sitios · **1** activos · 2026-11-05 → 2026-12-03
 
 Marcas suplantadas: [Banco Santander](../../marcas/santander/), [Banco de Chile](../../marcas/banco-de-chile/), [BancoEstado](../../marcas/bancoestado/), [Bci](../../marcas/bci/), [CGE](../../marcas/cge/), [Cencosud](../../marcas/cencosud/), [Falabella](../../marcas/falabella/), [Líder](../../marcas/lider/), [Metrogas](../../marcas/metrogas/), [TAG Total (Unired)](../../marcas/tag-total/), [Telsur (GTD)](../../marcas/telsur/)
 
@@ -15,11 +15,12 @@ Marcas suplantadas: [Banco Santander](../../marcas/santander/), [Banco de Chile]
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
+| 2026-12-03 | `telefoniadelsur2[.]carva[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-02 | `tusantachfle[.]impulsaplomeria[.]com` | Banco Santander | credenciales bancarias, clave dinámica y tarjeta | caido |
-| 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | 🔴 activo |
+| 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | caido |
 | 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
-| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `telsurenlinea2[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `mitelsur[.]inomodul[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-24 | `bchilesur[.]divorcioconamor[.]com` | Banco de Chile | credenciales bancarias y tarjeta | caido |
