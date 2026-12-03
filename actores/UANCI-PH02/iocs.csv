@@ -1,4 +1,5 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
+tutelsurenlinea.jkmdigital.com,https://tutelsurenlinea.jkmdigital.com/,45.56.119.127,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-12-03,activo,2026-12-03,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 tusantachfle.impulsaplomeria.com,https://tusantachfle.impulsaplomeria.com/2bbfe8db370dc079/personas/,45.79.198.83,Banco Santander,Santander,UANCI-PH02,"credenciales bancarias, clave dinámica y tarjeta",2026-12-02,activo,2026-12-02,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 tutelsurenlinea.gestransporte.com.mx,https://tutelsurenlinea.gestransporte.com.mx/,,Telsur (GTD),Telsur/GTD,UANCI-PH02,phishing,2026-12-01,activo,2026-12-01,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 tagtotal.grubtec.mx,https://tagtotal.grubtec.mx/,45.79.215.238,TAG Total (Unired),TAG Total,UANCI-PH02,pago de deuda falsa,2026-11-28,activo,2026-11-28,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz

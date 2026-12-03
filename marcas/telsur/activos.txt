@@ -2,3 +2,4 @@
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
 mitelsur.gotammaintenance.com.mx
 tutelsurenlinea.gestransporte.com.mx
+tutelsurenlinea.jkmdigital.com
