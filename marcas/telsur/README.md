@@ -1,10 +1,10 @@
 # Telsur (GTD)
 
-**23** sitios de phishing publicados · **4** activos · 2026-11-05 → 2026-12-03
+**22** sitios de phishing publicados · **3** activos · 2026-11-05 → 2026-12-03
 
 - Bloquear: [`activos.txt`](activos.txt)
 - Histórico: [`iocs.csv`](iocs.csv)
-- Actores: [UANCI-PH02 · Mirlo](../../actores/UANCI-PH02/), [Sin atribuir](../../actores/sin-atribuir/)
+- Actores: [UANCI-PH02 · Mirlo](../../actores/UANCI-PH02/)
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
@@ -16,7 +16,6 @@
 | 2026-11-22 | `telsurenlinea[.]daremexicali[.]org` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-11-18 | `tutslur[.]cdisatelite[.]com` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-11-18 | `telsurechile[.]cecoban[.]com` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
-| 2026-11-18 | `tagtotalo[.]top` | [sin-atribuir](../../actores/sin-atribuir/) | phishing | 🔴 activo |
 | 2026-11-18 | `servicios[.]actanonverba[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | redirector hacia el kit | caido |
 | 2026-11-17 | `telsurchile[.]beautyl[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-11-16 | `tutelsurenlinea[.]cippsa[.]com` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
