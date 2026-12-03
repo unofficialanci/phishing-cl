@@ -11,3 +11,4 @@ suplestoop.cl
 tag-cl.sbs
 tagtotalqg.cc
 tutelsurenlinea.jkmdigital.com
+wtagtotal.ink
