@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--500ea430-102a-5c06-9716-2e3cabb1fb76",
+  "id": "bundle--24ba1209-b05e-5aa3-b14c-c30406e1601e",
   "objects": [
     {
       "type": "identity",
@@ -201,30 +201,6 @@
         "phishing",
         "chile",
         "telsur"
-      ],
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--575313c9-eb62-5826-b94b-23c808efa385",
-      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
-      "created": "2026-12-03T00:00:00.000Z",
-      "modified": "2026-12-03T00:00:00.000Z",
-      "name": "Phishing TAG Total (Unired): unired-tagtotal.top",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'unired-tagtotal.top']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-24T00:00:00.000Z",
-      "labels": [
-        "phishing",
-        "chile",
-        "tag-total"
       ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -489,54 +465,6 @@
         "phishing",
         "chile",
         "telsur"
-      ],
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9f266206-e715-50bd-ae34-7ccdc19eb86e",
-      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
-      "created": "2026-12-03T00:00:00.000Z",
-      "modified": "2026-12-03T00:00:00.000Z",
-      "name": "Phishing TAG Total (Unired): tagtotalr.top",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'tagtotalr.top']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-18T00:00:00.000Z",
-      "labels": [
-        "phishing",
-        "chile",
-        "tag-total"
-      ],
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--dab1fbd3-f400-585c-9d7e-be80f54a5b43",
-      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
-      "created": "2026-12-03T00:00:00.000Z",
-      "modified": "2026-12-03T00:00:00.000Z",
-      "name": "Phishing TAG Total (Unired): tagtotalo.top",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'tagtotalo.top']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-18T00:00:00.000Z",
-      "labels": [
-        "phishing",
-        "chile",
-        "tag-total"
       ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -2417,30 +2345,6 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5c128753-a9f8-59ec-9e39-b44611748bf2",
-      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
-      "created": "2026-12-03T00:00:00.000Z",
-      "modified": "2026-12-03T00:00:00.000Z",
-      "name": "Phishing TAG Total (Unired): wtagtotal.ink",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'wtagtotal.ink']",
-      "pattern_type": "stix",
-      "valid_from": "1970-01-01T00:00:00.000Z",
-      "labels": [
-        "phishing",
-        "chile",
-        "tag-total"
-      ],
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
       "id": "indicator--56440c29-2c0f-5398-b32c-5fec7b091a11",
       "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
       "created": "2026-11-23T00:00:00.000Z",
@@ -2577,30 +2481,6 @@
         "phishing",
         "chile",
         "telsur"
-      ],
-      "object_marking_refs": [
-        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0beb9449-7fe0-555a-8cac-afd4bd602d3e",
-      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
-      "created": "2026-12-03T00:00:00.000Z",
-      "modified": "2026-12-03T00:00:00.000Z",
-      "name": "Phishing TAG Total (Unired): tagtotalqg.cc",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[domain-name:value = 'tagtotalqg.cc']",
-      "pattern_type": "stix",
-      "valid_from": "1970-01-01T00:00:00.000Z",
-      "labels": [
-        "phishing",
-        "chile",
-        "tag-total"
       ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
