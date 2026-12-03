@@ -7,7 +7,7 @@ Cada carpeta tiene un `activos.txt` (para bloquear) y un `iocs.csv` (histórico)
 | [Telsur (GTD)](telsur/) | 2 | 22 | 2026-11-05 → 2026-12-03 |
 | [BancoEstado](bancoestado/) | 2 | 21 | 2026-03-06 → 2026-12-01 |
 | [Transbank (Webpay)](transbank/) | — | 19 | 2026-03-03 → 2026-08-05 |
-| [TAG Total (Unired)](tag-total/) | 3 | 13 | 2026-11-12 → 2026-11-28 |
+| [TAG Total (Unired)](tag-total/) | 4 | 14 | 2026-11-12 → 2026-11-28 |
 | [Movistar](movistar/) | — | 11 | 2026-04-02 → 2026-09-08 |
 | [Entel](entel/) | 3 | 8 | 2026-08-19 → 2026-11-24 |
 | [Falabella](falabella/) | — | 6 | 2026-11-12 |
