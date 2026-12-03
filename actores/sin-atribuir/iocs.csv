@@ -1,5 +1,6 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
 tag-cl.sbs,https://tag-cl.sbs/cl/onlinepayment,104.21.58.8,Pasaste sin TAG (autopistas),Pasaste sin TAG (cobro de peaje; paso de pago Webpay/Unired),sin-atribuir,phishing,2026-12-02,activo,2026-12-02,
+unired-tagtotal.top,https://unired-tagtotal.top/,43.164.3.50,TAG Total (Unired),TAG Total,sin-atribuir,phishing,2026-11-24,activo,2026-12-03,
 enrel.life,https://enrel.life/,198.187.29.150,Entel,,sin-atribuir,pago de deuda falsa,2026-11-24,activo,2026-11-24,consulta de deuda falsa cobrada por MercadoPago; el backend está en consulta-de-pagos.replit.app
 consulta-de-pagos.replit.app,https://consulta-de-pagos.replit.app/,,Entel,,sin-atribuir,pago de deuda falsa,2026-11-24,activo,2026-11-24,backend y copia del phishing de enrel.life alojados en Replit: bloquear solo este subdominio y NO replit.app
 wtagtotal.ink,https://wtagtotal.ink/,104.21.53.182,TAG Total (Unired),TAG Total,sin-atribuir,phishing,,activo,2026-12-03,
