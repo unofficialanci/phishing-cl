@@ -4,6 +4,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-12-04 | `telsurenlinea3[.]corazondenino[.]org` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-03 | `telefoniadelsur2[.]carva[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-02 | `tusantachfle[.]impulsaplomeria[.]com` | Banco Santander | credenciales bancarias, clave dinámica y tarjeta | caido |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-09-17 | `equipo-entel[.]online` | Entel | datos personales y pago | caido |
 | 2026-09-17 | `compreme-aqui[.]online` | BancoEstado | credenciales bancarias | caido |
 | 2026-09-08 | `promocion-movistar[.]shop` | Movistar | datos personales y pago | caido |
-| 2026-09-07 | `compraqui-web[.]online` | BancoEstado | credenciales bancarias | caido |
