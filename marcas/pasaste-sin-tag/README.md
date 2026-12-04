@@ -1,6 +1,6 @@
 # Pasaste sin TAG (autopistas)
 
-**1** sitios de phishing publicados · **1** activos · 2026-12-02
+**1** sitios de phishing publicados · **0** activos · 2026-12-02
 
 - Bloquear: [`activos.txt`](activos.txt)
 - Histórico: [`iocs.csv`](iocs.csv)
@@ -8,4 +8,4 @@
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-02 | `tag-cl[.]sbs` | [sin-atribuir](../../actores/sin-atribuir/) | phishing | 🔴 activo |
+| 2026-12-02 | `tag-cl[.]sbs` | [sin-atribuir](../../actores/sin-atribuir/) | phishing | caido |

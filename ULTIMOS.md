@@ -7,7 +7,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-12-03 | `tutelsurenlinea[.]jkmdigital[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-03 | `telefoniadelsur2[.]carva[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-02 | `tusantachfle[.]impulsaplomeria[.]com` | Banco Santander | credenciales bancarias, clave dinámica y tarjeta | caido |
-| 2026-12-02 | `tag-cl[.]sbs` | Pasaste sin TAG (autopistas) | phishing | 🔴 activo |
+| 2026-12-02 | `tag-cl[.]sbs` | Pasaste sin TAG (autopistas) | phishing | caido |
 | 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | caido |
 | 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
@@ -39,7 +39,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-11-12 | `normas[.]arnom[.]com[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-12 | `consultas[.]boutiquemonet[.]com` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-12 | `consultar[.]1-asesoria-contable[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
-| 2026-11-08 | `portal-entel[.]online` | Entel | datos personales y pago | 🔴 activo |
+| 2026-11-08 | `portal-entel[.]online` | Entel | datos personales y pago | caido |
 | 2026-11-06 | `telsurpagos[.]wikumx[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-06 | `telefoniadelsur1[.]aupaireducare[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-11-05 | `teslurenlinea[.]adconga[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |

@@ -2,6 +2,5 @@
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
 checkout-verificacion.online
 compraraqui.shop
-portal-entel.online
 recargas-wom.online
 suplestoop.cl

@@ -94,7 +94,7 @@
       "created": "2026-12-02T00:00:00.000Z",
       "modified": "2026-12-02T00:00:00.000Z",
       "name": "Phishing Pasaste sin TAG (autopistas): tag-cl.sbs",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -862,7 +862,7 @@
       "created": "2026-11-23T00:00:00.000Z",
       "modified": "2026-11-23T00:00:00.000Z",
       "name": "Phishing Entel: portal-entel.online",
-      "description": "Sitio de phishing contra usuarios de Chile (datos personales y pago). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (datos personales y pago). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
