@@ -10,7 +10,7 @@ Cada carpeta tiene un `activos.txt` (para bloquear) y un `iocs.csv` (histórico)
 | [Movistar](movistar/) | — | 11 | 2026-04-02 → 2026-09-08 |
 | [TAG Total (Unired)](tag-total/) | — | 10 | 2026-11-12 → 2026-11-28 |
 | [Entel](entel/) | 2 | 8 | 2026-08-19 → 2026-11-24 |
-| [Falabella](falabella/) | — | 6 | 2026-11-12 |
+| [Falabella](falabella/) | 1 | 7 | 2026-11-12 → 2026-12-04 |
 | [Tiendas falsas (sin marca)](tiendas-falsas/) | 1 | 6 | 2026-05-29 → 2026-10-13 |
 | [Banco Santander](santander/) | — | 3 | 2026-12-02 |
 | [Metrogas](metrogas/) | — | 3 | — |
