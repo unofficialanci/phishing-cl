@@ -2,3 +2,4 @@
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
 checkout-verificacion.online
 compraraqui.shop
+estadoenlinea.globaltek.mx

@@ -1,6 +1,6 @@
 # BancoEstado
 
-**21** sitios de phishing publicados · **2** activos · 2026-03-06 → 2026-12-01
+**22** sitios de phishing publicados · **3** activos · 2026-03-06 → 2026-12-05
 
 - Bloquear: [`activos.txt`](activos.txt)
 - Histórico: [`iocs.csv`](iocs.csv)
@@ -8,6 +8,7 @@
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-12-05 | `estadoenlinea[.]globaltek[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | credenciales bancarias y tarjeta | 🔴 activo |
 | 2026-12-01 | `checkout-verificacion[.]online` | [UANCI-PH01](../../actores/UANCI-PH01/) | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-11-27 | `compraraqui[.]shop` | [UANCI-PH01](../../actores/UANCI-PH01/) | credenciales bancarias | 🔴 activo |
 | 2026-11-21 | `estadoenlinea[.]dizukmex[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | credenciales bancarias y tarjeta | caido |
