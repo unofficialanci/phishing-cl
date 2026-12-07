@@ -4,6 +4,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-12-07 | `telsurenlinea[.]factusolucion[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-07 | `mitelsurenlinea[.]ipemi[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-05 | `estadoenlinea[.]globaltek[.]mx` | BancoEstado | credenciales bancarias y tarjeta | 🔴 activo |
 | 2026-12-04 | `telsurenlinea3[.]corazondenino[.]org` | Telsur (GTD) | pago de deuda falsa | caido |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-10-13 | `suplestoop[.]cl` | Tiendas falsas (sin marca) | tienda falsa (señuelo) | 🔴 activo |
 | 2026-10-03 | `mundo-entel[.]online` | Entel | datos personales y pago | caido |
 | 2026-09-23 | `compreaqui[.]live` | BancoEstado | credenciales bancarias | caido |
-| 2026-09-22 | `webpay-comercio[.]online` | Banco de Chile | credenciales bancarias | caido |
