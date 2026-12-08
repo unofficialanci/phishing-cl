@@ -1,5 +1,4 @@
 # Dominios de phishing ACTIVOS al exportar — UANCI-PH02 · Mirlo. TLP:CLEAR · CC BY 4.0.
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
 estadoenlinea.globaltek.mx
-mitelsurenlinea.ipemi.com.mx
-telsurenlinea.factusolucion.com.mx
+telsurenlinea.saxkarenmiranda.com

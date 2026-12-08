@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--7244846e-ff7b-5af9-af87-4d694e460544",
+  "id": "bundle--26423655-9487-5eac-903f-deda52c64afd",
   "objects": [
     {
       "type": "identity",
@@ -17,12 +17,36 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--d39041c6-24b4-54d3-a118-70d254ae5848",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-08T00:00:00.000Z",
+      "modified": "2026-12-08T00:00:00.000Z",
+      "name": "Phishing Telsur (GTD): telsurenlinea.saxkarenmiranda.com",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'telsurenlinea.saxkarenmiranda.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "telsur"
+      ],
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--1706daf7-5e5a-5417-b8cd-a8fcc6a7a5a2",
       "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
       "created": "2026-12-07T00:00:00.000Z",
       "modified": "2026-12-07T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): telsurenlinea.factusolucion.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -46,7 +70,7 @@
       "created": "2026-12-07T00:00:00.000Z",
       "modified": "2026-12-07T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): mitelsurenlinea.ipemi.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -118,7 +142,7 @@
       "created": "2026-12-04T00:00:00.000Z",
       "modified": "2026-12-04T00:00:00.000Z",
       "name": "Phishing Falabella: teayudamos.tech",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -3022,6 +3046,20 @@
         "Mirlo"
       ],
       "primary_motivation": "personal-gain",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fe7fe654-0dab-5ec9-b4f0-6bcd31d4271d",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-08T00:00:00.000Z",
+      "modified": "2026-12-08T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d39041c6-24b4-54d3-a118-70d254ae5848",
+      "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
