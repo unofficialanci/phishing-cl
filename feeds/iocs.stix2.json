@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--26423655-9487-5eac-903f-deda52c64afd",
+  "id": "bundle--2657d864-30c4-506d-b889-6c6641ec5daf",
   "objects": [
     {
       "type": "identity",
@@ -27,6 +27,30 @@
         "malicious-activity"
       ],
       "pattern": "[domain-name:value = 'telsurenlinea.saxkarenmiranda.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "telsur"
+      ],
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf3914f5-d9ac-5667-91ed-0007ba440f24",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-08T00:00:00.000Z",
+      "modified": "2026-12-08T00:00:00.000Z",
+      "name": "Phishing Telsur (GTD): telsurenlinea.diserquima.com.mx",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'telsurenlinea.diserquima.com.mx']",
       "pattern_type": "stix",
       "valid_from": "2026-12-08T00:00:00.000Z",
       "labels": [
@@ -94,7 +118,7 @@
       "created": "2026-12-05T00:00:00.000Z",
       "modified": "2026-12-05T00:00:00.000Z",
       "name": "Phishing BancoEstado: estadoenlinea.globaltek.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (credenciales bancarias y tarjeta). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (credenciales bancarias y tarjeta). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -3059,6 +3083,20 @@
       "modified": "2026-12-08T00:00:00.000Z",
       "relationship_type": "indicates",
       "source_ref": "indicator--d39041c6-24b4-54d3-a118-70d254ae5848",
+      "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1d73b2f4-dbf4-51bc-a525-9b2da3b59a79",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-08T00:00:00.000Z",
+      "modified": "2026-12-08T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--cf3914f5-d9ac-5667-91ed-0007ba440f24",
       "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
