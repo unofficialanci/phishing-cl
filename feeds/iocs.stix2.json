@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--2657d864-30c4-506d-b889-6c6641ec5daf",
+  "id": "bundle--9475fa6f-32d5-5a19-bbf2-8c813963d4e2",
   "objects": [
     {
       "type": "identity",
@@ -10,6 +10,30 @@
       "modified": "2026-11-22T00:00:00.000Z",
       "name": "phishing-cl",
       "identity_class": "group",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ad91ebd-bab9-5535-98f7-4bb5c695836a",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-09T00:00:00.000Z",
+      "modified": "2026-12-09T00:00:00.000Z",
+      "name": "Phishing Telsur (GTD): mitelsur.matouk.com.mx",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: caido.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'mitelsur.matouk.com.mx']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-09T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "telsur"
+      ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]
@@ -3070,6 +3094,20 @@
         "Mirlo"
       ],
       "primary_motivation": "personal-gain",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8257f3cb-c56c-56ab-a718-a782866ada94",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-09T00:00:00.000Z",
+      "modified": "2026-12-09T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9ad91ebd-bab9-5535-98f7-4bb5c695836a",
+      "target_ref": "intrusion-set--4fe86dce-ec1d-5504-b48b-eb0339d6b373",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]

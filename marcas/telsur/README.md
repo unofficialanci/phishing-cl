@@ -1,6 +1,6 @@
 # Telsur (GTD)
 
-**29** sitios de phishing publicados · **1** activos · 2026-11-05 → 2026-12-08
+**30** sitios de phishing publicados · **1** activos · 2026-11-05 → 2026-12-09
 
 - Bloquear: [`activos.txt`](activos.txt)
 - Histórico: [`iocs.csv`](iocs.csv)
@@ -8,6 +8,7 @@
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
+| 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | phishing | caido |
 | 2026-12-08 | `telsurenlinea[.]saxkarenmiranda[.]com` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-12-08 | `telsurenlinea[.]diserquima[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | 🔴 activo |
 | 2026-12-07 | `telsurenlinea[.]factusolucion[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
