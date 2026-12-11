@@ -15,7 +15,7 @@ Marcas suplantadas: [Banco Santander](../../marcas/santander/), [Banco de Chile]
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | Telsur (GTD) | phishing | caido |
+| 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | Telsur (GTD) | phishing | desconocido |
 | 2026-12-08 | `telsurenlinea[.]saxkarenmiranda[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-08 | `telsurenlinea[.]diserquima[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
 | 2026-12-07 | `telsurenlinea[.]factusolucion[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |

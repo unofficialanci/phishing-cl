@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--9475fa6f-32d5-5a19-bbf2-8c813963d4e2",
+  "id": "bundle--f489ff8f-9e7e-57f0-b9ac-394428cec89d",
   "objects": [
     {
       "type": "identity",
@@ -17,12 +17,36 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
+      "id": "indicator--35e4d1f1-20d0-5f1b-bf48-f778cae36cfc",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "name": "Phishing Entel: contrata-entel.online",
+      "description": "Sitio de phishing contra usuarios de Chile (captura de credenciales y tarjeta). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'contrata-entel.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-10T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "entel"
+      ],
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
       "id": "indicator--9ad91ebd-bab9-5535-98f7-4bb5c695836a",
       "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
       "created": "2026-12-09T00:00:00.000Z",
       "modified": "2026-12-09T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): mitelsur.matouk.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: caido.",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: desconocido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -3094,6 +3118,20 @@
         "Mirlo"
       ],
       "primary_motivation": "personal-gain",
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--08e31d75-5d8a-5063-94cf-31cef2c11d35",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--35e4d1f1-20d0-5f1b-bf48-f778cae36cfc",
+      "target_ref": "intrusion-set--9ec9b0e2-bca6-5a78-a001-5c909d8f906e",
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
       ]

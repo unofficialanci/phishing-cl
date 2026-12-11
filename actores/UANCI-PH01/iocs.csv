@@ -1,4 +1,5 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
+contrata-entel.online,https://contrata-entel.online/,66.29.148.179,Entel,,UANCI-PH01,captura de credenciales y tarjeta,2026-12-10,activo,2026-12-11,
 checkout-verificacion.online,https://checkout-verificacion.online/,66.29.148.141,BancoEstado,Compraquí de BancoEstado / Webpay,UANCI-PH01,captura de credenciales y tarjeta,2026-12-01,activo,2026-12-01,
 compraraqui.shop,http://compraraqui.shop/,66.29.148.167,BancoEstado,Compraquí de BancoEstado / Webpay,UANCI-PH01,credenciales bancarias,2026-11-27,activo,2026-11-29,captura de credenciales y tarjeta con operador en vivo (telco → Compraquí/Webpay)
 comprameaqui.online,https://comprameaqui.online/,66.29.148.144,BancoEstado,Compraquí de BancoEstado / Webpay,UANCI-PH01,credenciales bancarias,2026-11-19,caido,2026-11-23,captura de credenciales y tarjeta con operador en vivo (telco → Compraquí/Webpay)
