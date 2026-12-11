@@ -8,9 +8,9 @@
 
 | Detectado | Dominio | Actor | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | phishing | desconocido |
+| 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | phishing | 🔴 activo |
 | 2026-12-08 | `telsurenlinea[.]saxkarenmiranda[.]com` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
-| 2026-12-08 | `telsurenlinea[.]diserquima[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | 🔴 activo |
+| 2026-12-08 | `telsurenlinea[.]diserquima[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-12-07 | `telsurenlinea[.]factusolucion[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-12-07 | `mitelsurenlinea[.]ipemi[.]com[.]mx` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |
 | 2026-12-04 | `telsurenlinea3[.]corazondenino[.]org` | [UANCI-PH02](../../actores/UANCI-PH02/) | pago de deuda falsa | caido |

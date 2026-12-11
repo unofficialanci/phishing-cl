@@ -1,6 +1,6 @@
 {
   "type": "bundle",
-  "id": "bundle--f489ff8f-9e7e-57f0-b9ac-394428cec89d",
+  "id": "bundle--03a39075-de73-56c8-916a-8b640fbcc120",
   "objects": [
     {
       "type": "identity",
@@ -46,7 +46,7 @@
       "created": "2026-12-09T00:00:00.000Z",
       "modified": "2026-12-09T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): mitelsur.matouk.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: desconocido.",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -94,7 +94,7 @@
       "created": "2026-12-08T00:00:00.000Z",
       "modified": "2026-12-08T00:00:00.000Z",
       "name": "Phishing Telsur (GTD): telsurenlinea.diserquima.com.mx",
-      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: activo.",
+      "description": "Sitio de phishing contra usuarios de Chile (pago de deuda falsa). Estado al exportar: caido.",
       "indicator_types": [
         "malicious-activity"
       ],
@@ -2601,6 +2601,30 @@
         "phishing",
         "chile",
         "transbank"
+      ],
+      "object_marking_refs": [
+        "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c128753-a9f8-59ec-9e39-b44611748bf2",
+      "created_by_ref": "identity--5f9b7a95-1bf7-52f6-a9ef-da06110dc06a",
+      "created": "2026-12-11T00:00:00.000Z",
+      "modified": "2026-12-11T00:00:00.000Z",
+      "name": "Phishing TAG Total (Unired): wtagtotal.ink",
+      "description": "Sitio de phishing contra usuarios de Chile (phishing). Estado al exportar: activo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'wtagtotal.ink']",
+      "pattern_type": "stix",
+      "valid_from": "1970-01-01T00:00:00.000Z",
+      "labels": [
+        "phishing",
+        "chile",
+        "tag-total"
       ],
       "object_marking_refs": [
         "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"

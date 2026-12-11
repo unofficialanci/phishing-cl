@@ -6,4 +6,4 @@ Un actor es un mismo operador (kit, infraestructura y forma de operar) aunque ca
 |---|---|---|---|---|
 | [UANCI-PH01 · Tricahue](UANCI-PH01/) | Banco de Chile, BancoEstado, Entel, Movistar, Tiendas falsas (sin marca), Transbank (Webpay), WOM | 5 | 65 | 2026-03-03 → 2026-12-10 |
 | [UANCI-PH02 · Mirlo](UANCI-PH02/) | Banco Santander, Banco de Chile, BancoEstado, Bci, CGE, Cencosud, Falabella, Líder, Metrogas, TAG Total (Unired), Telsur (GTD) | 1 | 59 | 2026-11-05 → 2026-12-09 |
-| [Sin atribuir](sin-atribuir/) | Entel, Falabella, Pasaste sin TAG (autopistas) | 2 | 4 | 2026-11-24 → 2026-12-04 |
+| [Sin atribuir](sin-atribuir/) | Entel, Falabella, Pasaste sin TAG (autopistas), TAG Total (Unired) | 3 | 5 | 2026-11-24 → 2026-12-04 |

@@ -1,3 +1,3 @@
 # Dominios de phishing ACTIVOS al exportar — UANCI-PH02 · Mirlo. TLP:CLEAR · CC BY 4.0.
 # Un dominio por linea, sin defang, para DNS/proxy/firewall.
-telsurenlinea.diserquima.com.mx
+mitelsur.matouk.com.mx
