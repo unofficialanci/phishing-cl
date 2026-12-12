@@ -6,5 +6,6 @@ consulta-de-pagos.replit.app
 contrata-entel.online
 enrel.life
 mitelsur.dizukmex.com.mx
+mitelsur.ksedem.com.mx
 recargas-wom.online
 suplestoop.cl
