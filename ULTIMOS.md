@@ -4,9 +4,9 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-14 | `mitelsur[.]unimecid[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-12-14 | `mitelsur[.]unimecid[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-12 | `mitelsur[.]ksedem[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
-| 2026-12-12 | `mitelsur[.]dizukmex[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-12-12 | `mitelsur[.]dizukmex[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-10 | `contrata-entel[.]online` | Entel | captura de credenciales y tarjeta | 🔴 activo |
 | 2026-12-09 | `mitelsur[.]matouk[.]com[.]mx` | Telsur (GTD) | phishing | caido |
 | 2026-12-08 | `telsurenlinea[.]saxkarenmiranda[.]com` | Telsur (GTD) | pago de deuda falsa | caido |
@@ -22,7 +22,7 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-12-02 | `tusantachfle[.]impulsaplomeria[.]com` | Banco Santander | credenciales bancarias, clave dinámica y tarjeta | caido |
 | 2026-12-02 | `tag-cl[.]sbs` | Pasaste sin TAG (autopistas) | phishing | caido |
 | 2026-12-01 | `tutelsurenlinea[.]gestransporte[.]com[.]mx` | Telsur (GTD) | phishing | caido |
-| 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | 🔴 activo |
+| 2026-12-01 | `checkout-verificacion[.]online` | BancoEstado | captura de credenciales y tarjeta | caido |
 | 2026-11-28 | `tagtotal[.]grubtec[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-27 | `compraraqui[.]shop` | BancoEstado | credenciales bancarias | 🔴 activo |
 | 2026-11-25 | `mitelsur[.]gotammaintenance[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
