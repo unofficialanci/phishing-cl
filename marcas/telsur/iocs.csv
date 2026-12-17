@@ -1,4 +1,5 @@
 dominio,url,ip,marca,detalle_marca,actor,tipo,primera_deteccion,estado,publicado,nota
+telsurenlinea.bavs.com.mx,https://telsurenlinea.bavs.com.mx/,172.105.155.247,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-12-17,activo,2026-12-17,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 mitelsur.unimecid.com.mx,https://mitelsur.unimecid.com.mx/,45.79.253.148,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-12-14,caido,2026-12-14,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 mitelsur.ksedem.com.mx,https://mitelsur.ksedem.com.mx/,74.207.224.40,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-12-12,caido,2026-12-12,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
 mitelsur.dizukmex.com.mx,https://mitelsur.dizukmex.com.mx/,74.207.224.40,Telsur (GTD),Telsur/GTD,UANCI-PH02,pago de deuda falsa,2026-12-12,caido,2026-12-12,subdominio inyectado en la zona DNS de un tercero: NO bloquear el dominio raíz
