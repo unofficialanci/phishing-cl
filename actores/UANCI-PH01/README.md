@@ -15,7 +15,7 @@ Usa dominios desechables (.online, .shop, .store, .site, y .cl parecidos a marca
 
 **Por qué Tricahue:** el loro tricahue es bullicioso y "habla". Este actor conversa con la víctima en tiempo real: un operador humano la guía hasta sacarle la clave y el segundo factor.
 
-**65** sitios · **4** activos · 2026-03-03 → 2026-12-10
+**65** sitios · **3** activos · 2026-03-03 → 2026-12-10
 
 Marcas suplantadas: [Banco de Chile](../../marcas/banco-de-chile/), [BancoEstado](../../marcas/bancoestado/), [Entel](../../marcas/entel/), [Movistar](../../marcas/movistar/), [Tiendas falsas (sin marca)](../../marcas/tiendas-falsas/), [Transbank (Webpay)](../../marcas/transbank/), [WOM](../../marcas/wom/)
 
@@ -31,7 +31,7 @@ Marcas suplantadas: [Banco de Chile](../../marcas/banco-de-chile/), [BancoEstado
 | 2026-11-08 | `portal-entel[.]online` | Entel | datos personales y pago | caido |
 | 2026-11-05 | `aquicompre[.]store` | BancoEstado | credenciales bancarias | caido |
 | 2026-11-04 | `compremeaqui[.]shop` | BancoEstado | credenciales bancarias | caido |
-| 2026-10-13 | `suplestoop[.]cl` | Tiendas falsas (sin marca) | tienda falsa (señuelo) | 🔴 activo |
+| 2026-10-13 | `suplestoop[.]cl` | Tiendas falsas (sin marca) | tienda falsa (señuelo) | caido |
 | 2026-10-03 | `mundo-entel[.]online` | Entel | datos personales y pago | caido |
 | 2026-09-23 | `compreaqui[.]live` | BancoEstado | credenciales bancarias | caido |
 | 2026-09-22 | `webpay-comercio[.]online` | Banco de Chile | credenciales bancarias | caido |

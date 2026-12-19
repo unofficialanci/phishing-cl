@@ -4,7 +4,8 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 
 | Detectado | Dominio | Marca | Tipo | Estado |
 |---|---|---|---|---|
-| 2026-12-17 | `telsurenlinea[.]bavs[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | 🔴 activo |
+| 2026-12-19 | `telsurpagos[.]tib[.]com[.]mx` | Telsur (GTD) | phishing | caido |
+| 2026-12-17 | `telsurenlinea[.]bavs[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-14 | `mitelsur[.]unimecid[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-12 | `mitelsur[.]ksedem[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
 | 2026-12-12 | `mitelsur[.]dizukmex[.]com[.]mx` | Telsur (GTD) | pago de deuda falsa | caido |
@@ -53,4 +54,3 @@ URLs desactivadas a propósito (`hxxps`, `[.]`). Para bloquear usa [`feeds/activ
 | 2026-11-12 | `normas[.]arnom[.]com[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-12 | `consultas[.]boutiquemonet[.]com` | TAG Total (Unired) | pago de deuda falsa | caido |
 | 2026-11-12 | `consultar[.]1-asesoria-contable[.]mx` | TAG Total (Unired) | pago de deuda falsa | caido |
-| 2026-11-08 | `portal-entel[.]online` | Entel | datos personales y pago | caido |
